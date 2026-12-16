@@ -4,7 +4,7 @@
 
 <img src="./orbit/drift.svg" align="right" width="24%" alt="An astronaut floating in space">
 
-I’m Shivanshu, a student at SRM University AP. I’m interested in visual search, web development and animation.
+I’m Shivanshu. I work on visual search, web apps and animation.
 
 I’m building **Rewind** to find old screenshots from whatever I can remember about them. My other project, **Yoin**, is an anime diary for tracking episodes and sharing reviews with friends.
 
