@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="180" viewBox="0 0 220 180">
+<style>
+#suit{transform-origin:110px 90px;animation:drift 7s ease-in-out infinite alternate}
+#arm{transform-origin:122px 83px;animation:reach 5s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(-14px,12px) rotate(-32deg)}to{transform:translate(12px,-11px) rotate(21deg)}}
+@keyframes reach{to{transform:rotate(-42deg)}}
+@media(prefers-reduced-motion:reduce){g{animation:none!important}}
+</style>
+<rect width="220" height="180" fill="#08090b"/>
+<path stroke="#bbb" stroke-width="1.7" d="M24 55h2M50 113h1M126 22h1M190 133h2M68 35h1M156 150h1M184 70h1M32 149h1M152 46h1M98 156h1"/>
+<g id="suit" stroke="#44474a" stroke-width="1.5" stroke-linejoin="round" fill="#e9e9e7">
+<rect x="93" y="71" width="28" height="34" rx="4" fill="#73767a"/>
+<path d="M102 97L83 103 75 120 81 123 92 111 108 109M110 100L115 120 130 133 135 127 124 114 122 99"/>
+<path d="M79 116L73 122 81 130 84 124ZM127 130L133 137 142 127 135 125Z" fill="#83888e"/>
+<path d="M99 77L85 69 78 55 72 58 78 77 98 90Z"/>
+<path id="arm" d="M119 77L136 87 151 84 153 91 134 97 118 90Z"/>
+<rect x="97" y="74" width="28" height="31" rx="5"/>
+<path d="M99 98H123M78 63L73 65M85 104L94 111M117 117L125 112"/>
+<rect x="105" y="83" width="14" height="10" fill="#909598"/>
+<circle cx="112" cy="65" r="15"/>
+<ellipse cx="114" cy="65" rx="12" ry="10" fill="#101115"/>
+<path d="M106 63Q109 57 117 58" fill="none" stroke="#bcbfc4"/>
+</g></svg>
