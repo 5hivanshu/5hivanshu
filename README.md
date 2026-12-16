@@ -1,30 +1,15 @@
-<img src="./orbit/galaxy.svg" width="100%" alt="Welcome to Shivanshu’s GitHub. A purple pixel-art galaxy with a ringed planet.">
+<img src="./orbit/valley.svg" width="100%" alt="Shivanshu · Birds crossing a mountain valley">
 
-<h2 align="center">About me</h2>
+<h3 align="center">About me</h3>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./orbit/astronaut.png">
-  <img align="right" width="28%" src="./orbit/astronaut.gif" alt="A pixel-art astronaut drifting through space">
-</picture>
+<img src="./orbit/drift.svg" align="right" width="24%" alt="An astronaut floating in space">
 
-I’m Shivanshu. I like building tools around things I already do every day, from looking for old screenshots to keeping track of anime.
+I’m Shivanshu, a student at SRM University AP. I’m interested in visual search, web development and animation.
 
-- **Rewind** searches screenshots, photos, and bookmarks using text and visual similarity.
-- **Yoin** is an anime diary with a globe of posters, episode tracking, and spoiler-safe reviews.
-- **Artificial Insanity** is where I’m experimenting with anime-style character transformations.
+I’m building **Rewind** to find old screenshots from whatever I can remember about them. My other project, **Yoin**, is an anime diary for tracking episodes and sharing reviews with friends.
 
 <br clear="all">
 
-<h2 align="center">Technologies</h2>
+<h3 align="center">Technologies</h3>
 
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-241734?style=flat-square&amp;logo=python&amp;logoColor=E2C6FF">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-241734?style=flat-square&amp;logo=fastapi&amp;logoColor=E2C6FF">
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-241734?style=flat-square&amp;logo=sqlite&amp;logoColor=E2C6FF">
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-241734?style=flat-square&amp;logo=threedotjs&amp;logoColor=E2C6FF">
-  <img alt="Blender" src="https://img.shields.io/badge/Blender-241734?style=flat-square&amp;logo=blender&amp;logoColor=E2C6FF">
-</p>
-
-<h2 align="center">GitHub activity</h2>
-
-<p align="center"><a href="https://github.com/5hivanshu#js-contribution-activity-description">View my contribution calendar and recent activity ↓</a></p>
+<p align="center"><code>Python</code>　<code>FastAPI</code>　<code>SQLite</code>　<code>Three.js</code>　<code>Blender</code></p>
