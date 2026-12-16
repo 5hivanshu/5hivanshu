@@ -27,6 +27,4 @@ I’m Shivanshu. I like building tools around things I already do every day, fro
 
 <h2 align="center">GitHub activity</h2>
 
-<a href="https://github.com/5hivanshu#contribution-activity"><img width="100%" alt="Shivanshu’s GitHub contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=5hivanshu&amp;bg_color=100c21&amp;color=d9c0f5&amp;line=c482ff&amp;point=fff1fa&amp;area=true&amp;hide_border=true&amp;hide_title=true"></a>
-
-<p align="center"><a href="https://github.com/5hivanshu#contribution-activity">View contribution history</a></p>
+<p align="center"><a href="https://github.com/5hivanshu#js-contribution-activity-description">View my contribution calendar and recent activity ↓</a></p>
