@@ -13,3 +13,5 @@ I’m building **Rewind** to find old screenshots from whatever I can remember a
 <h3 align="center">Technologies</h3>
 
 <p align="center"><code>Python</code>　<code>FastAPI</code>　<code>SQLite</code>　<code>Three.js</code>　<code>Blender</code></p>
+
+<img src="./orbit/cat.svg" width="100%" alt="A little white pixel cat strolling across the page and pausing for a nap">
