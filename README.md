@@ -2,7 +2,7 @@
 
 I'm Shivanshu, a computer science student. I build games, search tools and small desktop apps, and I care a lot about how they feel to use.
 
-<img src="./world/redline-riot.svg" width="100%" alt="Redline Riot: arcade racing in the browser. 36 cars that transform, nine modes, online with friends. Built with three.js, Rapier and PeerJS.">
+<a href="https://github.com/5hivanshu/REDLINE-RIOT"><img src="./world/redline-riot.svg" width="100%" alt="Redline Riot: arcade racing in the browser. 36 cars that transform, nine modes, online with friends. Built with three.js, Rapier and PeerJS."></a>
 
 <a href="https://orbit-virid-chi.vercel.app"><img src="./world/orbit.svg" width="100%" alt="Orbit: every career is a galaxy. Prove a skill and its planet comes alive. Built with React, TypeScript and three.js."></a>
 
