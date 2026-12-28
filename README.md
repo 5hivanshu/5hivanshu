@@ -46,7 +46,7 @@ A quiet, sad game about something very small. That's all I'm saying until it's f
 
 ## The lights are on
 
-<img src="./world/lights-on.svg" width="100%" alt="A city at night with one building for each of the last 14 days, 15 to 28 December 2026. A white cat jumps across the roofs and one window lights up for each of 282 contributions. The tallest building is 23 December, with 54.">
+<img src="./world/lights-on.svg" width="100%" alt="A city at night with one building for each of the last 14 days. A white cat jumps across the roofs and lights one window for each contribution.">
 
 One building is one day, and one lit window is one contribution. The cat does the switches.
 
