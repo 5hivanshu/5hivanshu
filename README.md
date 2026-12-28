@@ -16,6 +16,8 @@ I'm Shivanshu, a computer science student. I build games, search tools and small
 
 <img src="./world/yoin.svg" width="100%" alt="Yoin: an anime diary. Track every episode and share reviews with friends. Built with Next.js, TypeScript and PostgreSQL.">
 
+<img src="./world/little-one.svg" width="100%" alt="Little One, a game in the works. Small and bright, lost in a dark red river. A gentle voice keeps saying: hold on. Built with three.js and TypeScript.">
+
 **Try them now:** [Orbit](https://orbit-virid-chi.vercel.app) and [Nexus](https://nexus-ruddy-phi.vercel.app) run in your browser.
 
 <img src="./orbit/cat.svg" width="100%" alt="A small white pixel cat strolling across the page and stopping for a nap">
