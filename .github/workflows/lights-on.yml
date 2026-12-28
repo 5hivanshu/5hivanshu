@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["world/*.py", ".github/workflows/lights-on.yml"]
+    paths: ["world/*.py", "world/languages.json", ".github/workflows/lights-on.yml"]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
       - run: python3 world/update-lights.py
       - name: Save the new drawing
         run: |
-          git add world/lights-on.json world/lights-on.svg
+          git add world/calendar.json world/lights-on.svg world/station.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

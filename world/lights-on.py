@@ -1,6 +1,6 @@
 """Draws lights-on.svg: one building per day, one lit window per contribution.
 
-Reads world/lights-on.json, {"YYYY-MM-DD": count}, and draws the last 14 days.
+Reads world/calendar.json, {"YYYY-MM-DD": count}, and draws the last 14 days.
 Needs only Python's standard library.
 """
 import json
@@ -105,5 +105,5 @@ def draw(days):
 
 
 if __name__ == "__main__":
-    counts = json.loads((HERE / "lights-on.json").read_text(encoding="utf-8"))
+    counts = json.loads((HERE / "calendar.json").read_text(encoding="utf-8"))
     (HERE / "lights-on.svg").write_text(draw(counts), encoding="utf-8")

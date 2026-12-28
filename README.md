@@ -50,4 +50,10 @@ A quiet, sad game about something very small. That's all I'm saying until it's f
 
 One building is one day, and one lit window is one contribution. The cat does the switches.
 
+## Now arriving
+
+<img src="./world/station.svg" width="100%" alt="A railway departure board with contributions in the last year, current streak, longest streak and biggest day. Below it, a train with one wagon per language: Python, JavaScript, TypeScript, C#, CSS, Rust and others.">
+
+The board follows my GitHub activity. The wagons are the languages in my projects, private ones included.
+
 <img src="./orbit/cat.svg" width="100%" alt="A small white pixel cat strolling across the page and stopping for a nap">
