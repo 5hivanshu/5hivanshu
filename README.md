@@ -34,6 +34,10 @@ A little planet that lives in the corner of your screen. Say <code>YouTube par l
 
 You finish an episode at 2 am and there's nobody awake to tell. Yoin keeps a diary of every episode you watch, with your notes and ratings, and lets you mark a review as a spoiler so nobody's evening gets ruined.
 
+<img src="./world/examverse.svg" width="100%" alt="ExamVerse: an exam room for a college. Timed papers, answers that save, and a live view for teachers. Built with Java, Spring Boot and MySQL.">
+
+An online exam shouldn't fall apart because the wifi did. ExamVerse saves answers as you go, and the clock runs on the server, so a reload doesn't cost you the paper. Teachers watch the room live and can pause someone or give them extra minutes. A camera alert is only ever a reason for a person to look, never a verdict.
+
 <img src="./world/little-one.svg" width="100%" alt="Little One, a game in the works. Small and bright, lost in a dark red river. A gentle voice keeps saying: hold on. Built with three.js and TypeScript.">
 
 A quiet, sad game about something very small. That's all I'm saying until it's finished.
@@ -52,7 +56,7 @@ One building is one day, and one lit window is one contribution. The cat does th
 
 ## Now arriving
 
-<img src="./world/station.svg" width="100%" alt="A railway departure board with contributions in the last year, current streak, longest streak and biggest day. Below it, a train with one wagon per language: Python, JavaScript, TypeScript, C#, CSS, Rust and others.">
+<img src="./world/station.svg" width="100%" alt="A railway departure board with contributions in the last year, current streak, longest streak and biggest day. Below it, a train with one wagon per language: Python, JavaScript, TypeScript, C#, CSS, Rust, Java and others.">
 
 The board follows my GitHub activity. The wagons are the languages in my projects, private ones included.
 

@@ -14,7 +14,7 @@ W, H = 1200, 460
 FONT = json.loads((HERE / "glyphs.json").read_text(encoding="utf-8"))
 PIXELS = runpy.run_path(str(HERE / "lights-on.py"))["FONT"]  # the same digits as on the city
 COLOURS = {"Python": "#4fb39b", "JavaScript": "#f2c94c", "TypeScript": "#5b9bea", "C#": "#9b7fe0", "CSS": "#ef7fae",
-           "Rust": "#e8875a", "HTML": "#e4483a", "Other": "#8aa5b5"}
+           "Rust": "#e8875a", "HTML": "#e4483a", "Java": "#d9a05b", "Other": "#8aa5b5"}
 
 
 def width(text, size):
