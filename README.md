@@ -14,7 +14,7 @@ I'm Shivanshu, a computer science student. I build games, search tools and small
 
 <img src="./world/aether.svg" width="100%" alt="Aether: tell your PC what to do, out loud, in English or Hinglish. Built with C# and Python.">
 
-<img src="./world/yoin.svg" width="100%" alt="Yoin: an anime diary. Track every episode and share reviews with friends. Built with Next.js, TypeScript and PostgreSQL.">
+<img src="./world/yoin.svg" width="100%" alt="Yoin: your anime diary. Find anime, keep track of what you watch, and write reviews. Built with Next.js, TypeScript and PostgreSQL.">
 
 <img src="./world/little-one.svg" width="100%" alt="Little One, a game in the works. Small and bright, lost in a dark red river. A gentle voice keeps saying: hold on. Built with three.js and TypeScript.">
 
