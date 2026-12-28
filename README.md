@@ -1,17 +1,21 @@
-<img src="./orbit/valley.svg" width="100%" alt="Shivanshu · Birds crossing a mountain valley">
+<img src="./world/skyline.svg" width="100%" alt="SHIVANSHU spelled out as buildings at dusk, with a white cat walking across the rooftops">
 
-<h3 align="center">About me</h3>
+I'm Shivanshu, a computer science student. I build games, search tools and small desktop apps, and I care a lot about how they feel to use.
 
-<img src="./orbit/drift.svg" align="right" width="24%" alt="An astronaut floating in space">
+<img src="./world/redline-riot.svg" width="100%" alt="Redline Riot: arcade racing in the browser. 36 cars that transform, nine modes, online with friends. Built with three.js, Rapier and PeerJS.">
 
-I’m Shivanshu. I work on visual search, web apps and animation.
+<a href="https://orbit-virid-chi.vercel.app"><img src="./world/orbit.svg" width="100%" alt="Orbit: every career is a galaxy. Prove a skill and its planet comes alive. Built with React, TypeScript and three.js."></a>
 
-I’m building **Rewind** to find old screenshots from whatever I can remember about them. My other project, **Yoin**, is an anime diary for tracking episodes and sharing reviews with friends.
+<a href="https://nexus-ruddy-phi.vercel.app"><img src="./world/nexus.svg" width="100%" alt="Nexus: send files straight from one device to another, with no account and no cloud storage. Built with Rust, TypeScript and WebRTC."></a>
 
-<br clear="all">
+<img src="./world/rewind.svg" width="100%" alt="Rewind: find an old screenshot by describing it, or by painting the colours you remember. Built with Python, FastAPI and SQLite.">
 
-<h3 align="center">Technologies</h3>
+<img src="./world/blackbox.svg" width="100%" alt="Blackbox: a flight recorder for Windows. When the PC lags, it shows where the time went. Built with Python.">
 
-<p align="center"><code>Python</code>　<code>FastAPI</code>　<code>SQLite</code>　<code>Three.js</code>　<code>Blender</code></p>
+<img src="./world/aether.svg" width="100%" alt="Aether: tell your PC what to do, out loud, in English or Hinglish. Built with C# and Python.">
 
-<img src="./orbit/cat.svg" width="100%" alt="A little white pixel cat strolling across the page and pausing for a nap">
+<img src="./world/yoin.svg" width="100%" alt="Yoin: an anime diary. Track every episode and share reviews with friends. Built with Next.js, TypeScript and PostgreSQL.">
+
+**Try them now:** [Orbit](https://orbit-virid-chi.vercel.app) and [Nexus](https://nexus-ruddy-phi.vercel.app) run in your browser.
+
+<img src="./orbit/cat.svg" width="100%" alt="A small white pixel cat strolling across the page and stopping for a nap">
