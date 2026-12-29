@@ -38,9 +38,18 @@ You finish an episode at 2 am and there's nobody awake to tell. Yoin keeps a dia
 
 An online exam shouldn't fall apart because the wifi did. ExamVerse saves answers as you go, and the clock runs on the server, so a reload doesn't cost you the paper. Teachers watch the room live and can pause someone or give them extra minutes. A camera alert is only ever a reason for a person to look, never a verdict.
 
+<img src="./world/breaklab.svg" width="100%" alt="BreakLab: break one line of your app and see what it was really for, before the viva asks. Built with React, Node.js and AI.">
+
+It's easy to submit code an AI wrote and hard to explain it in a viva. BreakLab takes one line out of your project, asks you what will happen, then runs the original and the broken app side by side. Here, one missing line lets the same order through twice. The AI only suggests what to break. If the browser can't see a difference, you never see the suggestion.
+
 <img src="./world/little-one.svg" width="100%" alt="Little One, a game in the works. Small and bright, lost in a dark red river. A gentle voice keeps saying: hold on. Built with three.js and TypeScript.">
 
 A quiet, sad game about something very small. That's all I'm saying until it's finished.
+
+## In other people's code
+
+- **[arabic-slug-js](https://github.com/mohmad-dev/arabic-slug-js/pull/9)** · merged. Text with nothing usable in it became an empty slug. Now you can set a fallback.
+- **[Grafana](https://github.com/grafana/grafana/pull/141299)** · in review. Two tooltips in Explore were fixed in English. This lets them be translated.
 
 ## How I work
 
