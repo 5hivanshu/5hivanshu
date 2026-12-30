@@ -50,6 +50,7 @@ A quiet, sad game about something very small. That's all I'm saying until it's f
 
 - **[arabic-slug-js](https://github.com/mohmad-dev/arabic-slug-js/pull/9)** · merged. Text with nothing usable in it became an empty slug. Now you can set a fallback.
 - **[Grafana](https://github.com/grafana/grafana/pull/141299)** · in review. Two tooltips in Explore were fixed in English. This lets them be translated.
+- **[Matimo](https://github.com/tallclub/matimo/pull/243)** · in review. Its web tool reported the wrong size for responses. Now it counts the real bytes.
 
 ## How I work
 
